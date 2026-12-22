@@ -1,0 +1,17 @@
+# audio and generated databases (copyright / large)
+songs/
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.m4a
+songs_db.pkl
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# misc
+.DS_Store
+Thumbs.db
