@@ -89,7 +89,6 @@ mini-shazam/
 
 ## Notes and limitations
 
-- **No songs are included** in this repository (copyright). Add your own audio files in admin mode. The files `songs_db.pkl` and `songs/` are git-ignored.
 - A song can only be recognised if it is in the database, and the clip should come from the same version of the song (a remix or live version will not match).
 - Small database and simple fingerprint compared with the real Shazam.
 
