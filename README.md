@@ -97,14 +97,6 @@ mini-shazam/
 
 Larger databases with an on-disk index, better robustness to strong noise and reverberation, support for recordings through a phone call, and a mobile-friendly interface.
 
-## Team
-
-- [Team name]
-- [Member 1]
-- [Member 2]
-- [Member 3]
-- [Member 4]
-
 ## License
 
 MIT, see [LICENSE](LICENSE).
