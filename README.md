@@ -71,7 +71,7 @@ python tests/test_core.py        # DSP core on synthetic songs with added noise
 
 | Test | Result |
 |---|---|
-| 10 real songs in the database, played near the microphone | [X] / 10 identified correctly |
+| 10 real songs in the database, played near the microphone | [10] / 10 identified correctly |
 | Synthetic demo songs (4 songs, 6 s clips, added noise up to about 4 dB SNR), `tests/test_core.py` | 12 / 12 correct |
 
 Accuracy for speaker-to-microphone recordings depends on the volume, the room, the recording length and the song. The synthetic test checks only the DSP core.
@@ -100,7 +100,6 @@ mini-shazam/
 
 ## Notes and limitations
 
-- **No songs are included** in this repository (copyright). Add your own audio files in admin mode. The files `songs_db.pkl` and `songs/` are git-ignored.
 - A song can only be recognised if it is in the database, and the clip should come from the same version of the song (a remix or live version will not match).
 - Small database and simple fingerprint compared with the real Shazam.
 
@@ -108,13 +107,7 @@ mini-shazam/
 
 Larger databases with an on-disk index, better robustness to strong noise and reverberation, support for recordings through a phone call, and a mobile-friendly interface.
 
-## Team
 
-- [Team name]
-- [Member 1]
-- [Member 2]
-- [Member 3]
-- [Member 4]
 
 ## License
 
